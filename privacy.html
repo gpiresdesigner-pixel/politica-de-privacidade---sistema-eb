@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Sistema EB</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #161b27;
+      border-bottom: 1px solid #1e2739;
+      padding: 1.25rem 0;
+    }
+
+    .header-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo { font-size: 22px; }
+
+    .header-text h1 {
+      font-size: 15px;
+      font-weight: 600;
+      color: #f1f5f9;
+      line-height: 1.2;
+    }
+
+    .header-text p {
+      font-size: 12px;
+      color: #64748b;
+      margin-top: 2px;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 3rem 2rem 5rem;
+    }
+
+    .page-title {
+      font-size: 28px;
+      font-weight: 700;
+      color: #f1f5f9;
+      margin-bottom: 0.5rem;
+    }
+
+    .last-updated {
+      font-size: 13px;
+      color: #475569;
+      margin-bottom: 3rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid #1e2739;
+    }
+
+    section { margin-bottom: 2.5rem; }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 600;
+      color: #cbd5e1;
+      margin-bottom: 0.75rem;
+      padding-left: 12px;
+      border-left: 3px solid #3b5bdb;
+    }
+
+    p {
+      font-size: 14.5px;
+      color: #94a3b8;
+      margin-bottom: 0.75rem;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 0.75rem;
+    }
+
+    ul li {
+      font-size: 14.5px;
+      color: #94a3b8;
+      padding: 4px 0 4px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: #3b5bdb;
+    }
+
+    a {
+      color: #6ea8fe;
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .table-wrapper {
+      border: 1px solid #1e2739;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-top: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+
+    thead {
+      background: #161b27;
+    }
+
+    thead th {
+      text-align: left;
+      padding: 10px 14px;
+      color: #64748b;
+      font-weight: 500;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 1px solid #1e2739;
+    }
+
+    tbody tr {
+      border-bottom: 1px solid #1a2235;
+    }
+
+    tbody tr:last-child { border-bottom: none; }
+
+    tbody tr:hover { background: #141926; }
+
+    tbody td {
+      padding: 10px 14px;
+      color: #94a3b8;
+      vertical-align: top;
+    }
+
+    tbody td:first-child { color: #cbd5e1; font-weight: 500; }
+
+    .callout {
+      background: #1a2235;
+      border: 1px solid #1e3a5f;
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      font-size: 14px;
+      color: #7dd3fc;
+      margin-top: 1rem;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: #1e3a5f;
+      color: #7dd3fc;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #334155;
+      padding: 2rem;
+      border-top: 1px solid #1e2739;
+    }
+
+    footer a { color: #475569; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <span class="logo">⚔️</span>
+    <div class="header-text">
+      <h1>Sistema EB</h1>
+      <p>Gerenciamento Militar — FiveM RP</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <h1 class="page-title">Política de Privacidade</h1>
+  <p class="last-updated">Última atualização: 25 de junho de 2026</p>
+
+  <section>
+    <h2>1. Introdução</h2>
+    <p>Esta Política de Privacidade descreve como o bot <strong>Sistema EB</strong> coleta, utiliza e protege as informações dos usuários no Discord. Ao interagir com o bot, você consente com as práticas descritas aqui.</p>
+  </section>
+
+  <section>
+    <h2>2. Dados coletados</h2>
+    <p>O bot coleta e armazena apenas os dados necessários para seu funcionamento:</p>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Dado</th>
+            <th>Origem</th>
+            <th>Finalidade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ID do usuário Discord</td>
+            <td>Discord API</td>
+            <td>Identificar o membro no sistema</td>
+          </tr>
+          <tr>
+            <td>Nome de usuário Discord</td>
+            <td>Discord API</td>
+            <td>Exibir no perfil do painel</td>
+          </tr>
+          <tr>
+            <td>Cargos do servidor</td>
+            <td>Discord API</td>
+            <td>Determinar nível de acesso (patente)</td>
+          </tr>
+          <tr>
+            <td>Nome do personagem (RP)</td>
+            <td>Cadastro manual</td>
+            <td>Identificação no jogo</td>
+          </tr>
+          <tr>
+            <td>ID do personagem (FiveM)</td>
+            <td>Cadastro manual</td>
+            <td>Vínculo com o jogo</td>
+          </tr>
+          <tr>
+            <td>Histórico de ações e missões</td>
+            <td>Registros no painel</td>
+            <td>Progressão e ranking</td>
+          </tr>
+          <tr>
+            <td>Resultados de provas e cursos</td>
+            <td>Sistema de provas</td>
+            <td>Qualificação e promoções</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Como os dados são usados</h2>
+    <p>Os dados coletados são utilizados exclusivamente para:</p>
+    <ul>
+      <li>Gerenciar a hierarquia e progressão dos membros da corporação</li>
+      <li>Enviar notificações via DM sobre promoções, medalhas e resultados de provas</li>
+      <li>Exibir rankings e fichas de membros nos comandos de slash</li>
+      <li>Registrar histórico de atividades dentro do roleplay</li>
+    </ul>
+    <p>Nenhum dado é vendido, compartilhado ou utilizado para fins comerciais ou publicitários.</p>
+  </section>
+
+  <section>
+    <h2>4. Armazenamento e segurança</h2>
+    <p>Os dados são armazenados em banco de dados PostgreSQL hospedado na plataforma Neon, com conexão criptografada via SSL. O acesso ao banco é restrito ao sistema e à equipe de administração.</p>
+    <ul>
+      <li>Comunicação entre bot e banco sempre via SSL/TLS</li>
+      <li>Tokens e segredos armazenados como variáveis de ambiente, nunca em código</li>
+      <li>Acesso ao painel restrito por autenticação via Discord OAuth2</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. Retenção de dados</h2>
+    <p>Os dados são mantidos enquanto o membro fizer parte da corporação. Após desligamento, os registros históricos podem ser mantidos por até 90 dias para fins de auditoria interna, após os quais são removidos ou anonimizados.</p>
+  </section>
+
+  <section>
+    <h2>6. Seus direitos</h2>
+    <p>Você pode a qualquer momento:</p>
+    <ul>
+      <li>Solicitar a exclusão dos seus dados pessoais</li>
+      <li>Solicitar acesso às informações armazenadas sobre você</li>
+      <li>Revogar o acesso do bot às suas informações do Discord</li>
+    </ul>
+    <div class="callout">
+      Para exercer esses direitos, entre em contato com a administração pelo servidor Discord oficial.
+    </div>
+  </section>
+
+  <section>
+    <h2>7. Dados de terceiros</h2>
+    <p>O bot acessa a API do Discord exclusivamente para verificar membros do servidor e consultar cargos. Não coletamos dados além dos listados na seção 2. Para mais informações sobre como o Discord trata seus dados, consulte a <a href="https://discord.com/privacy" target="_blank">Política de Privacidade do Discord</a>.</p>
+  </section>
+
+  <section>
+    <h2>8. Menores de idade</h2>
+    <p>O bot não é direcionado a menores de 13 anos. Caso identifiquemos que um usuário menor de 13 anos coletou dados sem consentimento, removeremos as informações imediatamente.</p>
+  </section>
+
+  <section>
+    <h2>9. Alterações nesta política</h2>
+    <p>Esta política pode ser atualizada a qualquer momento. Alterações relevantes serão comunicadas no servidor Discord. O uso continuado do bot após alterações constitui aceitação da nova política.</p>
+  </section>
+
+  <section>
+    <h2>10. Contato</h2>
+    <p>Dúvidas sobre privacidade? Entre em contato com a administração diretamente pelo servidor Discord oficial da corporação.</p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Sistema EB — FiveM RP &nbsp;·&nbsp; <a href="terms.html">Termos de Serviço</a></p>
+</footer>
+
+</body>
+</html>
